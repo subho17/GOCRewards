@@ -874,7 +874,7 @@ export default function App() {
        <div className="flex items-center">
   <a href="#hero" className="flex items-center">
   <img
-  src="/logo.svg"
+  src="public/logo.png"
   alt="RewardsOnClick"
   className="h-20 md:h-24 w-auto object-contain"
 />

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="RewardsOnClick team illustration">
+  <rect width="1600" height="900" fill="#FFF8F5"/>
+  <rect x="0" y="0" width="1600" height="900" fill="url(#bg)"/>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCEAEC"/>
+      <stop offset="100%" stop-color="#FBECCF"/>
+    </linearGradient>
+  </defs>
+  <circle cx="240" cy="220" r="120" fill="#C41E3A" opacity="0.12"/>
+  <circle cx="1280" cy="240" r="160" fill="#C9A24B" opacity="0.12"/>
+  <rect x="220" y="240" width="1160" height="420" rx="32" fill="#FFFFFF" stroke="#F0E2E0" stroke-width="4"/>
+  <rect x="280" y="300" width="220" height="260" rx="24" fill="#FCEAEC"/>
+  <rect x="540" y="300" width="220" height="260" rx="24" fill="#FBF6F5"/>
+  <rect x="800" y="300" width="220" height="260" rx="24" fill="#FCEAEC"/>
+  <rect x="1060" y="300" width="220" height="260" rx="24" fill="#FBF6F5"/>
+  <circle cx="390" cy="380" r="64" fill="#1A1414" opacity="0.8"/>
+  <circle cx="650" cy="380" r="64" fill="#C41E3A" opacity="0.85"/>
+  <circle cx="910" cy="380" r="64" fill="#C9A24B" opacity="0.85"/>
+  <circle cx="1170" cy="380" r="64" fill="#1A1414" opacity="0.8"/>
+  <rect x="330" y="470" width="120" height="28" rx="14" fill="#1A1414" opacity="0.9"/>
+  <rect x="590" y="470" width="120" height="28" rx="14" fill="#1A1414" opacity="0.9"/>
+  <rect x="850" y="470" width="120" height="28" rx="14" fill="#1A1414" opacity="0.9"/>
+  <rect x="1110" y="470" width="120" height="28" rx="14" fill="#1A1414" opacity="0.9"/>
+  <text x="360" y="690" fill="#1A1414" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Strategy</text>
+  <text x="620" y="690" fill="#1A1414" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Operations</text>
+  <text x="880" y="690" fill="#1A1414" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Client Success</text>
+  <text x="1140" y="690" fill="#1A1414" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Technology</text>
+</svg>
